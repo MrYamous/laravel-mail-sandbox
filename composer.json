@@ -1,0 +1,22 @@
+{
+    "name": "yamous/laravel-mail-sandbox",
+    "description": "Catch mails for development",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Yamous\\MailSandbox\\": "src/"
+        }
+    },
+    "require": {
+        "illuminate/support": "^12.31",
+        "illuminate/database": "^12.31"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Yamous\\MailSandbox\\MailSandboxServiceProvider"
+            ]
+        }
+    }
+}
