@@ -9,8 +9,9 @@ use Symfony\Component\HttpFoundation\JsonResponse;
 
 final class SandboxMailJsonController extends Controller
 {
-    public function __invoke(SandboxMail $mail): JsonResponse
+    public function __invoke(int $id): JsonResponse
     {
+        $mail = SandboxMail::findOrFail($id);
         return Response::json([
             'id'        => $mail->id,
             'subject'   => $mail->subject,
