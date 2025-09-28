@@ -8,11 +8,21 @@
             "Yamous\\MailSandbox\\": "src/"
         }
     },
+    "autoload-dev": {
+        "psr-4": {
+            "Yamous\\MailSandbox\\Tests\\": "tests/"
+        }
+    },
     "require": {
         "illuminate/support": "^12.31",
         "illuminate/database": "^12.31",
         "illuminate/routing": "^12.31",
         "illuminate/mail": "^12.31"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0",
+        "pestphp/pest": "^4.0",
+        "pestphp/pest-plugin-laravel": "^4.0"
     },
     "extra": {
         "laravel": {
@@ -20,5 +30,13 @@
                 "Yamous\\MailSandbox\\MailSandboxServiceProvider"
             ]
         }
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "scripts": {
+        "test": "pest"
     }
 }

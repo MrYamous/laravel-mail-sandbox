@@ -5,7 +5,7 @@ namespace Yamous\MailSandbox;
 use Illuminate\Mail\MailManager;
 use Illuminate\Support\ServiceProvider;
 use Symfony\Component\Mailer\Transport\TransportInterface;
-use Yamous\SandboxMail\SandboxMailTransport;
+use Yamous\MailSandbox\SandboxMailTransport;
 
 class MailSandboxServiceProvider extends ServiceProvider
 {

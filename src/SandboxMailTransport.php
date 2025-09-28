@@ -1,6 +1,6 @@
 <?php
 
-namespace Yamous\SandboxMail;
+namespace Yamous\MailSandbox;
 
 use Illuminate\Support\Carbon;
 use Symfony\Component\Mailer\SentMessage;
