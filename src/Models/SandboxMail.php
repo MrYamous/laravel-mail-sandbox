@@ -6,11 +6,11 @@ use Illuminate\Database\Eloquent\Model;
 
 class SandboxMail extends Model
 {
-    protected string $table = 'sandbox_mails';
+    protected $table = 'sandbox_mails';
 
-    public bool $timestamps = false;
+    public $timestamps = false;
 
-    protected array $fillable = [
+    protected $fillable = [
         'from',
         'to',
         'cc',
@@ -22,7 +22,7 @@ class SandboxMail extends Model
         'is_read',
     ];
 
-    protected array $casts = [
+    protected $casts = [
         'to'       => 'array',
         'cc'       => 'array',
         'bcc'      => 'array',
