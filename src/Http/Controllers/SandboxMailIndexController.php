@@ -2,7 +2,7 @@
 
 namespace Yamous\MailSandbox\Http\Controllers;
 
-use App\Models\SandboxMail;
+use Yamous\MailSandbox\Models\SandboxMail;
 use Illuminate\Contracts\View\View as ViewContract;
 use Illuminate\Support\Facades\View;
 use Illuminate\Routing\Controller;

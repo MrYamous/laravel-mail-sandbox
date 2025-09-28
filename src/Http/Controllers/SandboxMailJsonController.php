@@ -2,7 +2,7 @@
 
 namespace Yamous\MailSandbox\Http\Controllers;
 
-use App\Models\SandboxMail;
+use Yamous\MailSandbox\Models\SandboxMail;
 use Illuminate\Support\Facades\Response;
 use Illuminate\Routing\Controller;
 use Symfony\Component\HttpFoundation\JsonResponse;

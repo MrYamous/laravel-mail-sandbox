@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Models;
+namespace Yamous\MailSandbox\Models;
 
 use Illuminate\Database\Eloquent\Model;
 
