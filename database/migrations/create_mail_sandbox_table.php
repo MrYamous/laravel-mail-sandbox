@@ -30,6 +30,6 @@ return new class extends Migration
 
     public function down(): void
     {
-        Schema::dropIfExists('mailbase_emails');
+        Schema::dropIfExists('sandbox_mails');
     }
 };

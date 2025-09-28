@@ -11,7 +11,8 @@
     "require": {
         "illuminate/support": "^12.31",
         "illuminate/database": "^12.31",
-        "illuminate/routing": "^12.31"
+        "illuminate/routing": "^12.31",
+        "illuminate/mail": "^12.31"
     },
     "extra": {
         "laravel": {
