@@ -14,11 +14,15 @@ final class SandboxMailTransport extends AbstractTransport
     {
         $email = MessageConverter::toEmail($message->getOriginalMessage());
 
+        $to  = $email->getTo() ? array_map(fn($addr) => $addr->getAddress(), $email->getTo()) : [];
+        $cc  = $email->getCc() ? array_map(fn($addr) => $addr->getAddress(), $email->getCc()) : [];
+        $bcc = $email->getBcc() ? array_map(fn($addr) => $addr->getAddress(), $email->getBcc()) : [];
+
         SandboxMail::create([
             'from'      => $email->getFrom()[0]->getAddress() ?? null,
-            'to'        => collect($email->getTo())->pluck('address'),
-            'cc'        => collect($email->getCc())->pluck('address'),
-            'bcc'       => collect($email->getBcc())->pluck('address'),
+            'to'        => $to,
+            'cc'        => $cc,
+            'bcc'       => $bcc,
             'subject'   => $email->getSubject(),
             'body_html' => $email->getHtmlBody(),
             'body_text' => $email->getTextBody(),
