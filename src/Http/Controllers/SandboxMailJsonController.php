@@ -11,7 +11,7 @@ final class SandboxMailJsonController extends Controller
 {
     public function __invoke(int $id): JsonResponse
     {
-        $mail = SandboxMail::findOrFail($id);
+        $mail = SandboxMail::findOrFail($id)->markAsRead();
         return Response::json([
             'id'        => $mail->id,
             'subject'   => $mail->subject,

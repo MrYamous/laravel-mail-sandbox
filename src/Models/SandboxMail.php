@@ -29,4 +29,14 @@ class SandboxMail extends Model
         'sent_at'  => 'datetime',
         'is_read'  => 'boolean',
     ];
+
+    public function markAsRead(): self
+    {
+        if (! $this->is_read) {
+            $this->update(['is_read' => true]);
+            $this->refresh();
+        }
+
+        return $this;
+    }
 }
